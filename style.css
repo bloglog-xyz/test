@@ -1,0 +1,81 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+    margin: 20px;
+    font-family: monospace;
+    background-color: gainsboro;
+    font-size: 11pt;
+    word-break: keep-all;
+}
+
+/*.nav {
+    position: absolute;
+    width: 300px;
+    height: 100%;
+}*/
+
+h1 {
+    font-size: 11pt;
+    font-weight: normal;
+    background-color: forestgreen;
+    color: white;
+    display: inline;
+}
+
+.bloglog {
+    color: white;
+}
+
+ul, details, img {
+    margin-top: 20px;
+}
+
+li {
+    margin-left: 20px;
+}
+
+li::marker {
+  color: violet;
+  content: "❀ ";
+}
+
+
+mark {
+    background-color: white;
+}
+
+a {
+    color: forestgreen;
+}
+
+a:visited {
+
+}
+
+a:hover {
+    background-color: forestgreen;
+    color: white;
+}
+
+
+img {
+    width: 100px;
+    border: 3px dodgerblue double;
+    border-radius: 30px;
+}
+
+small {
+    display: block;
+}
+
+
+
+
+
+@media screen and (max-width: 704px) {
+
+}
